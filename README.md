@@ -1,9 +1,9 @@
-# FIRE JISAN — Protected Build
+# 𝐓𝐀𝐍𝐕𝐈𝐑 𝐑𝐗 — Protected Build
 
 Free Fire TCP Guild Bot & Rank System web application.
 
-**Brand:** FIRE JISAN  
-**Protection:** All Python source files are encoded with **FIRE JISAN Dual-Mode Emoji Encoder v6.0 (Runnable Mode)**.  
+**Brand:** 𝐓𝐀𝐍𝐕𝐈𝐑 𝐑𝐗  
+**Protection:** All Python source files are encoded with **𝐓𝐀𝐍𝐕𝐈𝐑 𝐑𝐗 Dual-Mode Emoji Encoder v6.0 (Runnable Mode)**.  
 The source code is locked inside emoji vaults and cannot be easily read or stolen.  
 The files remain fully runnable on Railway / Docker / local Python.
 
@@ -26,4 +26,4 @@ Set environment variables: `API_SECRET_KEY`, `CLIENT_SECRET`, `ADMIN_PASSWORD`.
 - Core logic (app.py, br_engine.py, guest_generator.py, message_ids.py, etc.) is fully protected.
 - Logo: `/assets/fire_jisan_logo.png`
 
-Protected by 🔥 FIRE JISAN Emoji Vault 🔥
+Protected by 🔥 𝐓𝐀𝐍𝐕𝐈𝐑 𝐑𝐗 Emoji Vault 🔥

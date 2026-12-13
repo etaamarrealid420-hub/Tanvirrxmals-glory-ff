@@ -4,30 +4,14 @@
     "is_admin": true,
     "credits": 999999,
     "guilds": [],
-    "created": 1796229123.9935977
+    "created": 1797054411.5462878
   },
-  "shihab_ff_857": {
-    "password": "fdf1b5420829efd939a5c56827ee6103d66fb782dbf026b9cf82f9e024cce5fc",
+  "http://localhost:20000/": {
+    "password": "7927a6b38830c88876cd8b8ab01d04a044a16ed7e68e63a8e306ae7fa820262e",
     "is_admin": false,
-    "credits": 9999999,
+    "credits": 8,
     "guilds": [],
-    "created": 1796229124.0070844
-  },
-  "jisan": {
-    "password": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
-    "is_admin": false,
-    "credits": 9999995,
-    "guilds": [
-      {
-        "guild_id": "3107460221",
-        "clan_id": "3107460221",
-        "launch_id": "3107460221_1796912121957_6125",
-        "count": 4,
-        "region": "BD",
-        "at": 1796912121.9579701
-      }
-    ],
-    "created": 1796912093.5637739
+    "created": 1797137617.8945444
   },
   "http://localhost:20000": {
     "password": "1b92a9788623772b6b2c7b5f6b999286f03d7be240357d847ea79ff907d8dfd0",
@@ -35,13 +19,20 @@
     "credits": 4,
     "guilds": [
       {
-        "guild_id": "3107937499",
-        "clan_id": "3107937499",
+        "guild_id": "3107937173",
+        "clan_id": "3107937173",
         "count": 4,
         "region": "BD",
-        "at": 1797136555.7477682
+        "at": 1797137924.8259003
       }
     ],
-    "created": 1797136551.016236
+    "created": 1797137919.3919966
+  },
+  "if \"</body>\" in html:         html = html.replace(\"</body>\", sasuke_js + \"\\n</body>\", 1)     else:         html = html + \"\\n\" + sasuke_js      with open(html_file, \"w\", encoding=\"utf-8\") as f:         f.write(html)  print(\"sasuke_exact_applied\") eof python fix_sasuke_exact.py": {
+    "password": "01567b5e085f1a4eaf6b6a474e8d7ca44e4ecc486a5075f19dd04315269a6223",
+    "is_admin": false,
+    "credits": 8,
+    "guilds": [],
+    "created": 1797139421.8974833
   }
 }

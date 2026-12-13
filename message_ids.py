@@ -1,5 +1,5 @@
 # 🔥💀👁️🌑🖤🧿🔥 𝔽𝕀ℝ𝔼 𝕁𝕀𝕊𝔸ℕ • 𝔼𝕄𝕆𝕁𝕀 𝕍𝔸𝕌𝕃𝕋 🔥🧿🖤🌑👁️💀🔥
-# ⚠️ Protected by FIRE JISAN — Do NOT edit signature or emojis!
+# ⚠️ Protected by FIRE TANVIR — Do NOT edit signature or emojis!
 
 __FJ_SIG__ = 'FIREJISAN::RUNNABLE::V6'
 __FJ_VAULT__ = """
