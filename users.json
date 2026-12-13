@@ -1,0 +1,47 @@
+{
+  "admin": {
+    "password": "c10a833ebd0c8f4e74d0031cbda66c60ef9314b55dfaea1a84072c050df9d2be",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796229123.9935977
+  },
+  "shihab_ff_857": {
+    "password": "fdf1b5420829efd939a5c56827ee6103d66fb782dbf026b9cf82f9e024cce5fc",
+    "is_admin": false,
+    "credits": 9999999,
+    "guilds": [],
+    "created": 1796229124.0070844
+  },
+  "jisan": {
+    "password": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
+    "is_admin": false,
+    "credits": 9999995,
+    "guilds": [
+      {
+        "guild_id": "3107460221",
+        "clan_id": "3107460221",
+        "launch_id": "3107460221_1796912121957_6125",
+        "count": 4,
+        "region": "BD",
+        "at": 1796912121.9579701
+      }
+    ],
+    "created": 1796912093.5637739
+  },
+  "http://localhost:20000": {
+    "password": "1b92a9788623772b6b2c7b5f6b999286f03d7be240357d847ea79ff907d8dfd0",
+    "is_admin": false,
+    "credits": 4,
+    "guilds": [
+      {
+        "guild_id": "3107937499",
+        "clan_id": "3107937499",
+        "count": 4,
+        "region": "BD",
+        "at": 1797136555.7477682
+      }
+    ],
+    "created": 1797136551.016236
+  }
+}
